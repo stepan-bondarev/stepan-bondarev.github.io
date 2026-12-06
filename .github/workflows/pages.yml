@@ -33,6 +33,7 @@ jobs:
           mkdir public
           unzip -q portfolio-1.zip -d public
           unzip -q portfolio-2.zip -d public
+          find public -type f \( -name '*.html' -o -name '*.xml' -o -name robots.txt \) -exec sed -i 's|https://stephenbb-v3\.github\.io|https://stepan-bondarev.github.io|g' {} +
           test -f public/index.html
           test -f public/ru/index.html
           test -f public/selected/index.html
